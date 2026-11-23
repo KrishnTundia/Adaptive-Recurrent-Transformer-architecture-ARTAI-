@@ -10,7 +10,6 @@
 [![Compression](https://img.shields.io/badge/Param_Compression-75%25--85%25-brightgreen.svg?style=for-the-badge)](#2-recursive-parameter-sharing-the-preludeloopcoda-formalism)
 [![KV Cache Reduction](https://img.shields.io/badge/KV--Cache_Reduction-50%25--65%25-success.svg?style=for-the-badge)](#4-memory-footprint-reduction-merged-ek--ev-cache-mechanics)
 [![Speculative Speedup](https://img.shields.io/badge/Lossless_Speedup-1.8x--2.4x-orange.svg?style=for-the-badge)](#6-elastic-depth-scaling-layerskip-adaptation--speculative-decoding)
-[![VRAM Overhead](https://img.shields.io/badge/Extra_VRAM-0_Bytes-informational.svg?style=for-the-badge)](#6-elastic-depth-scaling-layerskip-adaptation--speculative-decoding)
 
 <p align="center">
   <b>Recurrent Parameter Reuse</b> • <b>Topological Decoupling</b> • <b>Attention Cache Elimination</b> • <b>Elastic Early-Exit Distillation</b>
