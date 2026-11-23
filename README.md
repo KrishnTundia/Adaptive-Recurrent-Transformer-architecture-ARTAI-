@@ -1,6 +1,4 @@
-# Adaptive-Recurrent-Transformer-architecture
-
-# A Unified Methodology for Adaptive Recurrent Transformer architecture: The 7 Core Architectural Principles
+# A Unified Methodology for Adaptive Recurrent Transformer (ART) architecture for LLMs:
 
 ## Executive Summary
 This document synthesizes the seven core architectural and systems engineering principles of the high-efficiency neural compression framework. Rather than relying on brute-force vertical parameter scaling, this methodology combines recurrent parameter reuse, structural topological decoupling, attention cache elimination, and elastic early-exit distillation to achieve state-of-the-art inference efficiency, extreme parameter compression, and deterministic reliability.
