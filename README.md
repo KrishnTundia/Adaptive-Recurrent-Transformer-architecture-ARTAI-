@@ -2,7 +2,7 @@
 
 #UNDER DEVELOPMENT
 
-# 🧠 A Unified Methodology for Adaptive Recurrent Transformer Architecture
+# A Unified Methodology for Adaptive Recurrent Transformer Architecture
 ### *The 7 Core Architectural & Systems Engineering Principles*
 
 [![License](https://img.shields.io/badge/License-Apache_2.0-blue.svg?style=for-the-badge)](https://opensource.org/licenses/Apache-2.0)
@@ -19,12 +19,12 @@
 
 ---
 
-## 📋 Executive Summary
+## Executive Summary
 
 > [!IMPORTANT]
 > **Paradigm Shift:** Rather than relying on brute-force vertical parameter scaling, this methodology synthesizes **seven core architectural and systems engineering principles** to achieve state-of-the-art inference efficiency, extreme parameter compression, and deterministic reliability—all with **$0\text{ B}$** of additional speculative VRAM overhead.
 
-### 📊 Master Performance & Efficiency Summary
+### Master Performance & Efficiency Summary
 
 | Architectural Mechanism | Target Bottleneck | Quantified Impact / Metric | Mathematical Guarantee |
 | :--- | :--- | :--- | :--- |
@@ -37,7 +37,7 @@
 
 ---
 
-## 📑 Table of Contents
+## Table of Contents
 
 1. [The Efficiency Paradigm in Deep Generative Systems](#1-the-efficiency-paradigm-in-deep-generative-systems)
 2. [Recursive Parameter Sharing: The Prelude–Loop–Coda Formalism](#2-recursive-parameter-sharing-the-preludeloopcoda-formalism)
@@ -280,11 +280,11 @@ RESIDUAL_GATE_INIT = -2.197  # sigmoid(-2.197) ≈ 0.10
 
 ### 7.3 Commercialization Pathways
 
-1. **🏢 B2B Inference Cost-Reduction Consulting**
+1. ** B2B Inference Cost-Reduction Consulting**
    * Deploying adaptive early-exit architectures and lossless self-speculative pipelines to reduce enterprise cloud inference bills by **$50\%$ to $60\%$**.
-2. **🔒 Privacy-Centric Local / Edge Deployments**
+2. ** Privacy-Centric Local / Edge Deployments**
    * Running highly capable, knowledge-decoupled models directly on local workstations with **zero cloud data egress**.
-3. **🔬 Non-Dilutive Research Micro-Grants**
+3. ** Non-Dilutive Research Micro-Grants**
    * Securing **$5,000 - $50,000** in non-dilutive funding supported by verifiable open-source proof artifacts:
      * Public GitHub reference repository
      * Hugging Face Pareto efficiency leaderboard table
@@ -293,7 +293,7 @@ RESIDUAL_GATE_INIT = -2.197  # sigmoid(-2.197) ≈ 0.10
 ---
 
 <details>
-<summary><b>📌 Quick Reference: Citation & Repository Metadata</b></summary>
+<summary><b> Quick Reference: Citation & Repository Metadata</b></summary>
 
 ```bibtex
 @misc{adaptive_recurrent_transformer_7_principles,
