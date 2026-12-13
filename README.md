@@ -290,7 +290,7 @@ You can find the complete, publication-ready 16-section research paper—includi
 ### 🤗 Custom Qwen3.5-9B Adaptation (Hugging Face)
 Our custom-engineered **Qwen3.5-9B** Progressive-Stack LayerSkip adaptation (trained through Stage 5 On-Policy Distillation) is hosted on Hugging Face:
 
-* **Model Repository:** [**`HuggingFace`**](https://huggingface.co/KrishnTundia/Qwen3.5-9B-ART-architecture)
+* **Model Repository:** [**`KrishnTundia/Qwen3.5-9B-ART-architecture`**](https://huggingface.co/KrishnTundia/Qwen3.5-9B-ART-architecture)
 * **Base Donor:** `Qwen/Qwen3.5-9B` ($32$ layers, hidden dimension $4096$)
 * **Adapter Spec:** LoRA $r = 16$, $\alpha = 32$ ($43.2\text{M}$ trainable parameters, $0.48\%$ of base weights)
 * **Supported Early Exits:** `4L` ($39.63\text{ tok/s}$), `8L` ($31.50\text{ tok/s}$), `16L` ($18.78\text{ tok/s}$), `24L` ($13.56\text{ tok/s}$), and lossless `32L` ($10.15\text{ tok/s}$)
