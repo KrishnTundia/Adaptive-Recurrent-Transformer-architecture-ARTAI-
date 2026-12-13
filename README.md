@@ -1,7 +1,7 @@
 # 🧠 A Unified Methodology for Adaptive Recurrent Transformer Architecture
 
 [![License](https://img.shields.io/badge/License-Apache_2.0-blue.svg?style=for-the-badge)](LICENSE)
-[![Research Paper](https://img.shields.io/badge/📄_Research_Paper-Read_PDF-B31B1B.svg?style=for-the-badge)](./docs/adaptive-recurrent-transformer-paper.pdf)
+[![Research Paper](https://img.shields.io/badge/📄_Research_Paper-Read_PDF-B31B1B.svg?style=for-the-badge)](https://drive.google.com/file/d/1U1kgwEXekexXvJrYVwuAdKbjl1kX063M/view?usp=sharing)
 [![Hugging Face](https://img.shields.io/badge/🤗_Hugging_Face-Qwen3.5--9B_Adaptation-FFD21E.svg?style=for-the-badge&logoColor=black)](https://huggingface.co/KrishnTundia/Qwen3.5-9B-ART-architecture)
 [![Framework](https://img.shields.io/badge/PyTorch-Clean--Room-EE4C2C.svg?style=for-the-badge&logo=pytorch&logoColor=white)](https://pytorch.org/)
 
@@ -11,7 +11,7 @@
 
 > [!TIP]
 > **Published Artifacts & Downloads**
-> * 📄 **Find the Full Research Paper here:** [**Adaptive Recurrent Architecture with Symmetrical Dual-Ring Relevance Gating, Compressed EV-Caching, and Elastic Progressive-Stack LayerSkip (PDF)**](./docs/adaptive-recurrent-transformer-paper.pdf) *(Replace path with your uploaded PDF filename)*
+> * 📄 **Find the Full Research Paper here:** [**Adaptive Recurrent Architecture with Symmetrical Dual-Ring Relevance Gating, Compressed EV-Caching, and Elastic Progressive-Stack LayerSkip (PDF)**](https://drive.google.com/file/d/1U1kgwEXekexXvJrYVwuAdKbjl1kX063M/view?usp=sharing) *(Replace path with your uploaded PDF filename)*
 > * 🤗 **Custom Qwen3.5-9B Adaptation on Hugging Face:** [**`YOUR-USERNAME/Qwen3.5-9B-Adaptive-LayerSkip`**](https://huggingface.co/KrishnTundia/Qwen3.5-9B-ART-architecture) — *Custom Progressive-Stack LayerSkip LoRA adaptation ($r = 16$, $43.2\text{M}$ parameters) with Stage 5 on-policy distillation and lossless self-speculative decoding across exits `4L`, `8L`, `16L`, `24L`, and `32L`.*
 
 ---
@@ -285,7 +285,7 @@ RESIDUAL_GATE_INIT = -2.197  # sigmoid(-2.197) approx 0.10
 ### 📄 Full Technical Paper
 You can find the complete, publication-ready 16-section research paper—including full mathematical derivations, hardware telemetry on the GTX 1050 Ti Mobile ($4.29\text{ GB}$ VRAM), and chronological development logs—directly in this repository:
 
-* **Download / Read:** [**`adaptive-recurrent-transformer-paper.pdf`**](./docs/adaptive-recurrent-transformer-paper.pdf)
+* **Download / Read:** [**`adaptive-recurrent-transformer-paper.pdf`**](https://drive.google.com/file/d/1U1kgwEXekexXvJrYVwuAdKbjl1kX063M/view?usp=sharing)
 
 ### 🤗 Custom Qwen3.5-9B Adaptation (Hugging Face)
 Our custom-engineered **Qwen3.5-9B** Progressive-Stack LayerSkip adaptation (trained through Stage 5 On-Policy Distillation) is hosted on Hugging Face:
