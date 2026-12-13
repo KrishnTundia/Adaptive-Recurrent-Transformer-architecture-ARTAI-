@@ -12,7 +12,7 @@
 > [!TIP]
 > **Published Artifacts & Downloads**
 > * 📄 **Find the Full Research Paper here:** [**Adaptive Recurrent Architecture with Symmetrical Dual-Ring Relevance Gating, Compressed EV-Caching, and Elastic Progressive-Stack LayerSkip (PDF)**](https://drive.google.com/file/d/1U1kgwEXekexXvJrYVwuAdKbjl1kX063M/view?usp=sharing) *(Replace path with your uploaded PDF filename)*
-> * 🤗 **Custom Qwen3.5-9B Adaptation on Hugging Face:** [**`/KrishnTundia/Qwen3.5-9B-ART-architecture`**](https://huggingface.co/KrishnTundia/Qwen3.5-9B-ART-architecture) — *Custom Progressive-Stack LayerSkip LoRA adaptation ($r = 16$, $43.2\text{M}$ parameters) with Stage 5 on-policy distillation and lossless self-speculative decoding across exits `4L`, `8L`, `16L`, `24L`, and `32L`.*
+> * 🤗 **Custom Qwen3.5-9B Adaptation on Hugging Face:** [**`KrishnTundia/Qwen3.5-9B-ART-architecture`**](https://huggingface.co/KrishnTundia/Qwen3.5-9B-ART-architecture) — *Custom Progressive-Stack LayerSkip LoRA adaptation ($r = 16$, $43.2\text{M}$ parameters) with Stage 5 on-policy distillation and lossless self-speculative decoding across exits `4L`, `8L`, `16L`, `24L`, and `32L`.*
 
 ---
 
