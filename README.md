@@ -1,10 +1,8 @@
 # 🧠 A Unified Methodology for Adaptive Recurrent Transformer Architecture
 
-### *The 7 Core Architectural & Systems Engineering Principles*
-
 [![License](https://img.shields.io/badge/License-Apache_2.0-blue.svg?style=for-the-badge)](LICENSE)
 [![Research Paper](https://img.shields.io/badge/📄_Research_Paper-Read_PDF-B31B1B.svg?style=for-the-badge)](./docs/adaptive-recurrent-transformer-paper.pdf)
-[![Hugging Face](https://img.shields.io/badge/🤗_Hugging_Face-Qwen3.5--9B_Adaptation-FFD21E.svg?style=for-the-badge&logoColor=black)](https://huggingface.co/YOUR-USERNAME/YOUR-QWEN3.5-9B-ADAPTATION)
+[![Hugging Face](https://img.shields.io/badge/🤗_Hugging_Face-Qwen3.5--9B_Adaptation-FFD21E.svg?style=for-the-badge&logoColor=black)](https://huggingface.co/KrishnTundia/Qwen3.5-9B-ART-architecture)
 [![Framework](https://img.shields.io/badge/PyTorch-Clean--Room-EE4C2C.svg?style=for-the-badge&logo=pytorch&logoColor=white)](https://pytorch.org/)
 
 ---
@@ -14,7 +12,7 @@
 > [!TIP]
 > **Published Artifacts & Downloads**
 > * 📄 **Find the Full Research Paper here:** [**Adaptive Recurrent Architecture with Symmetrical Dual-Ring Relevance Gating, Compressed EV-Caching, and Elastic Progressive-Stack LayerSkip (PDF)**](./docs/adaptive-recurrent-transformer-paper.pdf) *(Replace path with your uploaded PDF filename)*
-> * 🤗 **Custom Qwen3.5-9B Adaptation on Hugging Face:** [**`YOUR-USERNAME/Qwen3.5-9B-Adaptive-LayerSkip`**](https://huggingface.co/YOUR-USERNAME/YOUR-QWEN3.5-9B-ADAPTATION) — *Custom Progressive-Stack LayerSkip LoRA adaptation ($r = 16$, $43.2\text{M}$ parameters) with Stage 5 on-policy distillation and lossless self-speculative decoding across exits `4L`, `8L`, `16L`, `24L`, and `32L`.*
+> * 🤗 **Custom Qwen3.5-9B Adaptation on Hugging Face:** [**`YOUR-USERNAME/Qwen3.5-9B-Adaptive-LayerSkip`**](https://huggingface.co/KrishnTundia/Qwen3.5-9B-ART-architecture) — *Custom Progressive-Stack LayerSkip LoRA adaptation ($r = 16$, $43.2\text{M}$ parameters) with Stage 5 on-policy distillation and lossless self-speculative decoding across exits `4L`, `8L`, `16L`, `24L`, and `32L`.*
 
 ---
 
@@ -35,6 +33,7 @@
 | **Dual-Stream Interception** | Sub-100M Hallucinations | Confidence abort at $\tau = 0.05$ | Deterministic API / SearXNG routing |
 
 ---
+### *The 7 Core Architectural & Systems Engineering Principles*
 
 ## 📑 Table of Contents
 
@@ -291,7 +290,7 @@ You can find the complete, publication-ready 16-section research paper—includi
 ### 🤗 Custom Qwen3.5-9B Adaptation (Hugging Face)
 Our custom-engineered **Qwen3.5-9B** Progressive-Stack LayerSkip adaptation (trained through Stage 5 On-Policy Distillation) is hosted on Hugging Face:
 
-* **Model Repository:** [**`https://huggingface.co/YOUR-USERNAME/YOUR-QWEN3.5-9B-ADAPTATION`**](https://huggingface.co/YOUR-USERNAME/YOUR-QWEN3.5-9B-ADAPTATION)
+* **Model Repository:** [**`https://huggingface.co/KrishnTundia/Qwen3.5-9B-ART-architecture`**](https://huggingface.co/KrishnTundia/Qwen3.5-9B-ART-architecture)
 * **Base Donor:** `Qwen/Qwen3.5-9B` ($32$ layers, hidden dimension $4096$)
 * **Adapter Spec:** LoRA $r = 16$, $\alpha = 32$ ($43.2\text{M}$ trainable parameters, $0.48\%$ of base weights)
 * **Supported Early Exits:** `4L` ($39.63\text{ tok/s}$), `8L` ($31.50\text{ tok/s}$), `16L` ($18.78\text{ tok/s}$), `24L` ($13.56\text{ tok/s}$), and lossless `32L` ($10.15\text{ tok/s}$)
